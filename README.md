@@ -19,13 +19,9 @@ Software engineer with 15+ years building software and leading engineering teams
 ## 📦 Open source
 
 - **[astro-blog](https://github.com/vdaluz/astro-blog)**: token-driven Astro blog components, related-posts scoring, and Shiki config, running in production on two of the sites above.
-  [![npm](https://img.shields.io/npm/dm/@vdaluz/astro-blog)](https://www.npmjs.com/package/@vdaluz/astro-blog)
 - **[astro-affiliate](https://github.com/vdaluz/astro-affiliate)**: an affiliate-link catalog resolver and disclosure components for Astro sites, enforcing that a link never ships without its FTC disclosure.
-  [![npm](https://img.shields.io/npm/dm/@vdaluz/astro-affiliate)](https://www.npmjs.com/package/@vdaluz/astro-affiliate)
 - **[astro-opt-in-analytics](https://github.com/vdaluz/astro-opt-in-analytics)**: consent-first analytics for Astro, an opt-in prompt and a script gate, with zero tracking requests until a visitor says yes.
-  [![npm](https://img.shields.io/npm/dm/@vdaluz/astro-opt-in-analytics)](https://www.npmjs.com/package/@vdaluz/astro-opt-in-analytics)
 - **[astro-og-cards](https://github.com/vdaluz/astro-og-cards)**: build-time OG and social-card generation for Astro, using satori and sharp.
-  [![npm](https://img.shields.io/npm/dm/@vdaluz/astro-og-cards)](https://www.npmjs.com/package/@vdaluz/astro-og-cards)
 - **[claude-skills](https://github.com/vdaluz/claude-skills)**: shareable Claude Code skills.
 - **[homelab-tools](https://github.com/vdaluz/homelab-tools)**: scripts and tools I use to manage and automate my homelab.
 - **[programming-problems](https://github.com/vdaluz/programming-problems)**: solutions to programming problems and interview questions.
