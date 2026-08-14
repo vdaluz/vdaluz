@@ -22,6 +22,7 @@ Software engineer with 15+ years building software and leading engineering teams
 - **[astro-affiliate](https://github.com/vdaluz/astro-affiliate)**: an affiliate-link catalog resolver and disclosure components for Astro sites, enforcing that a link never ships without its FTC disclosure.
 - **[astro-opt-in-analytics](https://github.com/vdaluz/astro-opt-in-analytics)**: consent-first analytics for Astro, an opt-in prompt and a script gate, with zero tracking requests until a visitor says yes.
 - **[astro-og-cards](https://github.com/vdaluz/astro-og-cards)**: build-time OG and social-card generation for Astro, using satori and sharp.
+- **[astro-inapp-escape](https://github.com/vdaluz/astro-inapp-escape)**: in-app-browser detection and escape for Astro sites, since platforms like Amazon Associates block their own affiliate links from rendering inside another app's webview.
 - **[claude-skills](https://github.com/vdaluz/claude-skills)**: shareable Claude Code skills.
 - **[homelab-tools](https://github.com/vdaluz/homelab-tools)**: scripts and tools I use to manage and automate my homelab.
 - **[programming-problems](https://github.com/vdaluz/programming-problems)**: solutions to programming problems and interview questions.
